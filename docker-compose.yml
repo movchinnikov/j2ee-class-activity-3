@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    container_name: employee-system
+    ports:
+      - "8080:8080"
+    environment:
+      - JAVA_OPTS=-Xmx512m

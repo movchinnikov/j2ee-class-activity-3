@@ -1,0 +1,58 @@
+{
+	"info": {
+		"_postman_id": "e3e3e3e3-e3e3-4e3e-a3e3-8e3d8e3d8e3d",
+		"name": "Employee Management System - Class Activity 3",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Add Employee",
+			"request": {
+				"method": "POST",
+				"header": [
+					{ "key": "Content-Type", "value": "application/json" }
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"firstName\": \"John\",\n    \"lastName\": \"Cena\",\n    \"email\": \"john@gmail.com\"\n}"
+				},
+				"url": { "raw": "http://localhost:8080/employee-system/api/employees", "host": ["localhost"], "port": "8080", "path": ["employee-system", "api", "employees"] }
+			}
+		},
+		{
+			"name": "Get All Employees",
+			"request": {
+				"method": "GET",
+				"url": { "raw": "http://localhost:8080/employee-system/api/employees", "host": ["localhost"], "port": "8080", "path": ["employee-system", "api", "employees"] }
+			}
+		},
+		{
+			"name": "Get Employee by ID",
+			"request": {
+				"method": "GET",
+				"url": { "raw": "http://localhost:8080/employee-system/api/employees/1", "host": ["localhost"], "port": "8080", "path": ["employee-system", "api", "employees", "1"] }
+			}
+		},
+		{
+			"name": "Update Employee",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{ "key": "Content-Type", "value": "application/json" }
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"firstName\": \"John (Updated)\",\n    \"lastName\": \"Cena\",\n    \"email\": \"john.cena@gmail.com\"\n}"
+				},
+				"url": { "raw": "http://localhost:8080/employee-system/api/employees/1", "host": ["localhost"], "port": "8080", "path": ["employee-system", "api", "employees", "1"] }
+			}
+		},
+		{
+			"name": "Delete Employee",
+			"request": {
+				"method": "DELETE",
+				"url": { "raw": "http://localhost:8080/employee-system/api/employees/1", "host": ["localhost"], "port": "8080", "path": ["employee-system", "api", "employees", "1"] }
+			}
+		}
+	]
+}
